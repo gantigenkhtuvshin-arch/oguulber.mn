@@ -1,0 +1,45 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Nunito', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Comfortaa', 'Nunito', ui-sans-serif, sans-serif;
+
+  --color-cream: #fff7f3;
+  --color-plum: #54182e;
+  --color-rosepop: #ff2e63;
+  --color-rosesoft: #ff8fb0;
+  --color-petal: #ffd9e8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+  background-color: #fff7f3;
+}
+
+::selection {
+  background: #ffd9e8;
+  color: #ff2e63;
+}
+
+.grain {
+  opacity: 0.55;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E");
+}
+
+/* thin cute scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fff0f5;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#ff8fb0, #ff2e63);
+  border-radius: 999px;
+  border: 2px solid #fff0f5;
+}
